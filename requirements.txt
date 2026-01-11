@@ -1,0 +1,12 @@
+streamlit
+streamlit-folium
+pandas
+numpy
+folium
+pyproj
+scikit-learn
+scipy
+matplotlib
+seaborn
+requests
+openpyxl
